@@ -1,0 +1,25 @@
+body {
+  font-family: "Songti SC", "Source Han Serif SC", "Noto Serif CJK SC", serif;
+  line-height: 1.75;
+  margin: 0 6%;
+}
+
+h1, h2, h3 {
+  font-family: "PingFang SC", "Source Han Sans SC", "Noto Sans CJK SC", sans-serif;
+  line-height: 1.4;
+  font-weight: 600;
+}
+
+h1 { font-size: 1.6em; margin: 1.4em 0 0.8em; }
+h2 { font-size: 1.3em; margin: 1.3em 0 0.6em; }
+h3 { font-size: 1.1em; margin: 1.1em 0 0.5em; }
+
+p { margin: 0.6em 0; text-indent: 2em; }
+h1 + p, h2 + p, h3 + p { text-indent: 0; }
+
+img { max-width: 100%; height: auto; margin: 0.8em auto; display: block; }
+
+blockquote {
+  margin: 0.8em 0 0.8em 1em;
+  color: #333;
+}

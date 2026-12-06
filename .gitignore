@@ -1,0 +1,7 @@
+.venv/
+out/
+*.epub
+.DS_Store
+__pycache__/
+.mineru/
+metadata.yaml
